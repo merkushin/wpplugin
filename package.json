@@ -13,9 +13,9 @@
 		"test": "wp-scripts test-unit-js --passWithNoTests"
 	},
 	"devDependencies": {
-		"@wordpress/scripts": "^37.0.0",
-		"vite": "^8.3.5",
-		"vitest": "^5.0.5"
+		"@wordpress/scripts": "^37.2.0",
+		"vite": "^8.4.0",
+		"vitest": "^5.1.2"
 	},
 	"engines": {
 		"node": ">=22.22"
